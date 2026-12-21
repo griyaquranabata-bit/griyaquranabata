@@ -315,4 +315,464 @@
                     <div>
                         <label class="block text-sm font-medium text-slate-700 mb-2">Pilih Program Belajar *</label>
                         <select id="reg-program" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 outline-none transition bg-white">
-                            <!-- Diisi dinamis berdasa
+                                                        <!-- Diisi dinamis berdasarkan program -->
+                        </select>
+                    </div>
+
+                    <button type="submit" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-4 rounded-xl transition shadow-md flex items-center justify-center gap-2">
+                        <i class="ph-bold ph-paper-plane-tilt"></i> Kirim Pendaftaran
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="kontak" class="bg-slate-900 text-slate-400 pt-16 pb-10 border-t border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                    <!-- Kolom 1: Logo & Alamat -->
+                    <div class="md:col-span-2">
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="1000455231.jpg"
+                                 alt="Logo Griya Qur'an Abata"
+                                 class="w-12 h-12 rounded-full object-cover border border-slate-700 bg-white"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/100x100/047857/fbbf24?text=ABATA';">
+                            <div>
+                                <h3 class="font-bold text-white text-lg">Griya Qur'an Abata</h3>
+                                <p class="text-xs text-emerald-400 font-medium">Qur'ani &bull; Mandiri &bull; Berprestasi</p>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 leading-relaxed max-w-md mb-4">
+                            Sidorejo, Rt 03 Rw 06, Weru, Kec. Weru, Kabupaten Sukoharjo, Jawa Tengah.
+                        </p>
+                        <!-- Media Sosial Griya Qur'an Abata -->
+                        <div class="flex items-center gap-4 relative z-10">
+                            <a href="https://www.instagram.com/griyaquranabata/"
+                               target="_blank" rel="noopener noreferrer"
+                               onclick="window.open(this.href, '_blank', 'noopener,noreferrer'); return false;"
+                               aria-label="Instagram Griya Quran Abata"
+                               class="text-2xl text-slate-300 hover:text-orange-500 transition cursor-pointer p-1">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://youtube.com/@griyaquranabata_official?si=3hY-6jime4LGY_Nw"
+                               target="_blank" rel="noopener noreferrer"
+                               onclick="window.open(this.href, '_blank', 'noopener,noreferrer'); return false;"
+                               aria-label="YouTube Griya Quran Abata"
+                               class="text-2xl text-slate-300 hover:text-red-500 transition cursor-pointer p-1">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="https://www.tiktok.com/@gqabata"
+                               target="_blank" rel="noopener noreferrer"
+                               onclick="window.open(this.href, '_blank', 'noopener,noreferrer'); return false;"
+                               aria-label="TikTok Griya Quran Abata"
+                               class="text-2xl text-slate-300 hover:text-white transition cursor-pointer p-1">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Kolom 2: Tautan Cepat -->
+                    <div>
+                        <h4 class="text-white font-semibold mb-4">Tautan Cepat</h4>
+                        <ul class="space-y-2.5 text-sm">
+                            <li><a href="#profil" class="hover:text-emerald-400 transition">Profil & Visi Misi</a></li>
+                            <li><a href="#program" class="hover:text-emerald-400 transition">Program Unggulan</a></li>
+                            <li><a href="#berita" class="hover:text-emerald-400 transition">Berita & Agenda</a></li>
+                            <li><a href="#daftar" class="hover:text-emerald-400 transition">Pendaftaran Santri</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Kolom 3: Jam Layanan & Humas -->
+                    <div>
+                        <h4 class="text-white font-semibold mb-4">Jam Layanan & Humas</h4>
+                        <p class="text-sm text-slate-400 mb-1">Senin - Sabtu: 13.00 - 15.00 WIB</p>
+                        <p class="text-sm text-red-400/90 mb-4">Minggu: Libur / Tutup</p>
+                        <a href="https://wa.me/6281318905687" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 hover:text-emerald-300 transition">
+                            <i class="fab fa-whatsapp text-lg"></i> 0813-1890-5687
+                        </a>
+                    </div>
+                </div>
+
+                <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+                    <p>&copy; 2026 Griya Qur'an Abata. Hak Cipta Dilindungi.</p>
+                    <button onclick="openLoginModal()" class="text-slate-500 hover:text-emerald-400 transition flex items-center gap-1 text-xs">
+                        <i class="ph ph-lock-key"></i> Portal Admin
+                    </button>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL LOGIN ADMIN                          -->
+    <!-- ========================================== -->
+    <div id="login-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl shadow-2xl border border-slate-200 w-full max-w-md overflow-hidden fade-in">
+            <div class="bg-emerald-900 px-6 py-5 text-white flex justify-between items-center">
+                <div class="flex items-center gap-2.5">
+                    <i class="ph-fill ph-shield-check text-amber-400 text-2xl"></i>
+                    <div>
+                        <h3 class="font-bold text-base leading-tight">Login Pengelola</h3>
+                        <p class="text-xs text-emerald-200">Griya Qur'an Abata</p>
+                    </div>
+                </div>
+                <button onclick="closeLoginModal()" class="text-emerald-200 hover:text-white transition">
+                    <i class="ph-bold ph-x text-xl"></i>
+                </button>
+            </div>
+            <form id="admin-login-form" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-slate-700 mb-1.5">Username</label>
+                    <input type="text" id="login-username" required placeholder="Masukkan username" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-700 mb-1.5">Password</label>
+                    <input type="password" id="login-password" required placeholder="Masukkan password" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 outline-none text-sm">
+                </div>
+                <p id="login-error" class="hidden text-xs text-red-600 font-medium bg-red-50 border border-red-200 px-3 py-2 rounded-lg">
+                    Username atau password salah!
+                </p>
+                <button type="submit" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-3 rounded-xl transition shadow-sm flex items-center justify-center gap-2 text-sm">
+                    <i class="ph-bold ph-sign-in"></i> Masuk ke Dashboard
+                </button>
+                <p class="text-center text-xs text-slate-400 pt-1">
+                    Default: <span class="font-mono text-slate-600">admin</span> / <span class="font-mono text-slate-600">abata2026</span>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- BAGIAN 2: DASHBOARD ADMIN / CMS            -->
+    <!-- ========================================== -->
+    <div id="admin-view" class="hidden min-h-screen bg-slate-100 flex flex-col md:flex-row">
+        
+        <!-- Sidebar CMS -->
+        <aside class="w-full md:w-64 bg-emerald-900 text-white flex flex-col justify-between shrink-0">
+            <div>
+                <div class="p-6 border-b border-emerald-800 flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-lg bg-amber-500 text-emerald-950 flex items-center justify-center font-bold">
+                        <i class="ph-fill ph-shield-check text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-sm leading-tight">CMS Panel</h2>
+                        <p class="text-xs text-emerald-300">Griya Qur'an Abata</p>
+                    </div>
+                </div>
+
+                <nav class="p-4 space-y-1">
+                    <button onclick="switchAdminTab('dashboard')" id="tab-dashboard" class="admin-tab w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium bg-emerald-800 text-white transition">
+                        <i class="ph ph-squares-four text-lg"></i> Dashboard
+                    </button>
+                    <button onclick="switchAdminTab('pendaftar')" id="tab-pendaftar" class="admin-tab w-full flex items-center justify-between px-4 py-3 rounded-xl text-sm font-medium text-emerald-100 hover:bg-emerald-800/60 transition">
+                        <div class="flex items-center gap-3">
+                            <i class="ph ph-users-three text-lg"></i> Pendaftar Baru
+                        </div>
+                        <span id="badge-pending" class="bg-amber-500 text-emerald-950 text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                    <button onclick="switchAdminTab('berita')" id="tab-berita" class="admin-tab w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium text-emerald-100 hover:bg-emerald-800/60 transition">
+                        <i class="ph ph-newspaper text-lg"></i> Kelola Berita
+                    </button>
+                    <button onclick="switchAdminTab('program')" id="tab-program" class="admin-tab w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium text-emerald-100 hover:bg-emerald-800/60 transition">
+                        <i class="ph ph-books text-lg"></i> Kelola Program
+                    </button>
+                </nav>
+            </div>
+
+            <div class="p-4 border-t border-emerald-800">
+                <button onclick="closeAdminDashboard()" class="w-full flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white px-4 py-2.5 rounded-xl text-sm font-medium transition">
+                    <i class="ph ph-arrow-left"></i> Lihat Website Publik
+                </button>
+            </div>
+        </aside>
+
+        <!-- Konten Utama CMS -->
+        <main class="flex-1 p-6 md:p-8 overflow-y-auto">
+            
+            <!-- Header Top CMS -->
+            <div class="flex justify-between items-center mb-8 pb-4 border-b border-slate-200">
+                <div>
+                    <h1 id="cms-page-title" class="text-2xl font-bold text-slate-800">Dashboard Ringkasan</h1>
+                    <p class="text-sm text-slate-500">Selamat datang, Administrator Griya Qur'an Abata.</p>
+                </div>
+                <div class="hidden sm:flex items-center gap-2 bg-white px-3 py-1.5 rounded-full border border-slate-200 text-xs font-medium text-slate-600">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Tersinkron Real-Time
+                </div>
+            </div>
+
+            <!-- TAB 1: DASHBOARD RINGKASAN -->
+            <div id="content-dashboard" class="admin-content fade-in space-y-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-slate-500">Pendaftar Menunggu</p>
+                                <h3 class="text-3xl font-bold text-amber-600 mt-1" id="cms-stat-pending">0</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl">
+                                <i class="ph ph-clock-countdown"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-slate-500">Total Santri Aktif</p>
+                                <h3 class="text-3xl font-bold text-emerald-700 mt-1" id="cms-stat-santri">142</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-2xl">
+                                <i class="ph ph-student"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-slate-500">Artikel Berita</p>
+                                <h3 class="text-3xl font-bold text-blue-700 mt-1" id="cms-stat-berita">0</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center text-2xl">
+                                <i class="ph ph-article"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-slate-500">Program Aktif</p>
+                                <h3 class="text-3xl font-bold text-purple-700 mt-1" id="cms-stat-program">0</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-700 flex items-center justify-center text-2xl">
+                                <i class="ph ph-books"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                    <h3 class="font-bold text-slate-800 mb-3">Sesuaikan Data Statistik Riil Griya Qur'an Abata</h3>
+                    <p class="text-sm text-slate-500 mb-4">Ubah angka di bawah ini agar sesuai dengan kondisi nyata di Abata. Perubahan akan langsung tersimpan permanen dan tampil di halaman depan.</p>
+                    <form id="stats-form" class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-end">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Jumlah Santri Aktif</label>
+                            <input type="number" id="input-stat-santri" required min="0" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Jumlah Asatidz Pengajar</label>
+                            <input type="number" id="input-stat-asatidz" required min="0" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 mb-1">Jumlah Alumni Hafidz</label>
+                            <input type="number" id="input-stat-alumni" required min="0" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none">
+                        </div>
+                        <div class="sm:col-span-3 flex justify-end">
+                            <button type="submit" class="bg-emerald-700 hover:bg-emerald-800 text-white px-5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-2">
+                                <i class="ph-bold ph-floppy-disk"></i> Simpan Statistik Riil
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- TAB 2: MANAJEMEN PENDAFTAR -->
+            <div id="content-pendaftar" class="admin-content hidden fade-in">
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="p-5 border-b border-slate-200 flex justify-between items-center">
+                        <h3 class="font-bold text-slate-800">Daftar Calon Santri Masuk</h3>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead class="bg-slate-50 text-slate-600 font-semibold border-b border-slate-200">
+                                <tr>
+                                    <th class="px-6 py-4">Nama Santri</th>
+                                    <th class="px-6 py-4">Wali / No. WA</th>
+                                    <th class="px-6 py-4">Program</th>
+                                    <th class="px-6 py-4">Status</th>
+                                    <th class="px-6 py-4 text-right">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="cms-applicants-table" class="divide-y divide-slate-100">
+                                <!-- Diisi dinamis -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: KELOLA BERITA (CRUD) -->
+            <div id="content-berita" class="admin-content hidden fade-in space-y-6">
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                    <h3 class="font-bold text-slate-800 mb-4">Tambah Berita / Kegiatan Baru</h3>
+                    <form id="add-news-form" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input type="text" id="news-title" required placeholder="Judul Berita / Kegiatan" class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none">
+                        <input type="text" id="news-category" required placeholder="Kategori (mis: Kegiatan, Pengumuman)" class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none">
+                                                <textarea id="news-summary" required rows="2" placeholder="Ringkasan singkat berita..." class="md:col-span-2 px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none"></textarea>
+                        <div class="md:col-span-2 flex justify-end">
+                            <button type="submit" class="bg-emerald-700 hover:bg-emerald-800 text-white px-5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-2">
+                                <i class="ph-bold ph-plus"></i> Publikasikan Berita
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="p-5 border-b border-slate-200">
+                        <h3 class="font-bold text-slate-800">Daftar Berita Terpublikasi</h3>
+                    </div>
+                    <div id="cms-news-list" class="divide-y divide-slate-100">
+                        <!-- Diisi dinamis -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 4: KELOLA PROGRAM (CRUD) -->
+            <div id="content-program" class="admin-content hidden fade-in space-y-6">
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                    <h3 class="font-bold text-slate-800 mb-4">Tambah Program Belajar</h3>
+                    <form id="add-program-form" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <input type="text" id="prog-name" required placeholder="Nama Program (mis: Tahfidz Anak)" class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none">
+                        <input type="text" id="prog-schedule" required placeholder="Jadwal (mis: Senin - Kamis, 16.00)" class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none">
+                        <input type="text" id="prog-target" required placeholder="Target (mis: 3 Juz / Tahun)" class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none">
+                        <textarea id="prog-desc" required rows="2" placeholder="Deskripsi singkat program..." class="md:col-span-3 px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 outline-none"></textarea>
+                        <div class="md:col-span-3 flex justify-end">
+                            <button type="submit" class="bg-emerald-700 hover:bg-emerald-800 text-white px-5 py-2.5 rounded-xl text-sm font-medium transition flex items-center gap-2">
+                                <i class="ph-bold ph-plus"></i> Tambah Program
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="p-5 border-b border-slate-200">
+                        <h3 class="font-bold text-slate-800">Daftar Program Aktif</h3>
+                    </div>
+                    <div id="cms-programs-list" class="divide-y divide-slate-100">
+                        <!-- Diisi dinamis -->
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- LOGIKA JAVASCRIPT (STATE & INTERAKSI)      -->
+    <!-- ========================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, doc, setDoc, addDoc, updateDoc, deleteDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Konfigurasi Cloud Database (Terhubung ke Firebase Griya Qur'an Abata)
+        const appId = 'griya-quran-abata';
+        const firebaseConfig = {
+            apiKey: "AIzaSyAG6qyHXZEtQoVkI8jhmJ4Kl6GgUtKOkyE",
+            authDomain: "griya-quran-abata.firebaseapp.com",
+            projectId: "griya-quran-abata",
+            storageBucket: "griya-quran-abata.firebasestorage.app",
+            messagingSenderId: "222076433694",
+            appId: "1:222076433694:web:f590ea81aeb12a6691450f"
+        };
+
+        let app = null;
+        let auth = null;
+        let db = null;
+
+        try {
+            app = initializeApp(firebaseConfig);
+            auth = getAuth(app);
+            db = getFirestore(app);
+        } catch (e) {
+            console.warn("Firebase gagal diinisialisasi. Mode lokal aktif.", e);
+        }
+
+        // State Aplikasi (tersinkron otomatis dari cloud)
+        let siteStats = { totalSantri: 0, totalAsatidz: 0, totalAlumni: 0 };
+        let programs = [];
+        let newsList = [];
+        let applicants = [];
+        let currentUser = null;
+
+        // Ekspos fungsi ke global window agar bisa dipanggil oleh atribut onclick HTML
+        window.toggleMobileMenu = toggleMobileMenu;
+        window.openLoginModal = openLoginModal;
+        window.closeLoginModal = closeLoginModal;
+        window.openAdminDashboard = openAdminDashboard;
+        window.closeAdminDashboard = closeAdminDashboard;
+        window.switchAdminTab = switchAdminTab;
+        window.updateApplicantStatus = updateApplicantStatus;
+        window.deleteNews = deleteNews;
+        window.deleteProgram = deleteProgram;
+
+        // Kredensial Admin (bisa diganti sesuai kebutuhan)
+        const ADMIN_CREDENTIALS = {
+            username: 'admin',
+            password: 'abata2026'
+        };
+
+        // Fungsi Notifikasi Toast
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const bgColor = type === 'success' ? 'bg-emerald-800' : (type === 'danger' ? 'bg-red-700' : 'bg-slate-800');
+            toast.className = `${bgColor} text-white px-5 py-3 rounded-xl shadow-lg text-sm font-medium flex items-center gap-2 fade-in`;
+            toast.innerHTML = `<i class="ph-fill ph-check-circle text-lg text-amber-400"></i> <span>${message}</span>`;
+            container.appendChild(toast);
+            setTimeout(() => toast.remove(), 3500);
+        }
+
+        // Autentikasi & Sinkronisasi Real-Time
+        async function initApp() {
+            if (!auth || !db) {
+                renderPublicStats();
+                renderPublicPrograms();
+                renderProgramOptions();
+                renderPublicNews();
+                renderCMSStats();
+                renderCMSApplicants();
+                renderCMSNews();
+                renderCMSPrograms();
+                return;
+            }
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    const cred = await signInWithCustomToken(auth, __initial_auth_token);
+                    currentUser = cred.user;
+                } else {
+                    const cred = await signInAnonymously(auth);
+                    currentUser = cred.user;
+                }
+                startRealtimeListeners();
+            } catch (err) {
+                console.error("Gagal terhubung ke server:", err);
+                showToast("Gagal terhubung ke penyimpanan online.", "danger");
+            }
+        }
+
+        function startRealtimeListeners() {
+            if (!currentUser) return;
+
+            // 1. Listener Statistik Riil
+            const statsDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'settings', 'stats');
+            onSnapshot(statsDocRef, (snap) => {
+                if (snap.exists()) {
+                    siteStats = snap.data();
+                } else {
+                    siteStats = { totalSantri: 0, totalAsatidz: 0, totalAlumni: 0 };
+                }
+                renderPublicStats();
+                renderCMSStats();
+            }, (err) => console.error("Error stats listener:", err));
+
+            // 2. Listener Program
+            const progCol = collection(db, 'artifacts', appId, 'public', 'data', 'programs');
+            onSnapshot(progCol, (snap) => {
+                programs = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+                renderPublicPrograms();
+                renderProgramOptions();
+                renderCMSPrograms();
+                renderCMSStats();
+            }, (err) => console.error("Error programs listener:", err));
+
+          
